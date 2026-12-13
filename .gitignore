@@ -1,4 +1,14 @@
-.venv/
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Environment variables
 .env
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
